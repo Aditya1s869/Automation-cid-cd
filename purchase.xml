@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+          <groups>
+
+              <run>
+
+                  <include name="purchaseOrder"/>
+
+              </run>
+
+         </groups>
+  <test thread-count="5" name="Order Placed">
+    <classes>
+      <class name="com.FireFlink.SeleniumFrameworkDesign.StandAloneTest"/>
+      
+      
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="5" name="Login Error Validation">
+    <classes>
+    
+      
+      <class name="com.FireFlink.SeleniumFrameworkDesign.ErrorValidation"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
